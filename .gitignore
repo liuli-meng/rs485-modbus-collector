@@ -1,0 +1,36 @@
+# Python 缓存
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+
+# PyInstaller 构建产物（.exe 建议上传至 GitHub Releases）
+build/
+dist/
+*.spec
+
+# 运行数据与本地日志
+data/
+*.db
+*.db-journal
+*.sqlite
+*.csv
+*.log
+
+# 第三方工具、驱动与厂家手册（体积大或涉及版权）
+tools/
+docs/
+evidence/
+
+# 本地调试截图与临时文件
+*.png
+*.jpg
+*.jpeg
+*.miora
+*.tmp
+
+# 编辑器与系统文件
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
