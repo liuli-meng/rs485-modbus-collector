@@ -14,7 +14,7 @@
 
 ### 方式一：直接下载 exe（推荐）
 
-前往 [Releases](https://github.com/liuli-meng/rs485-modbus-collector/releases) 下载 `RS485实时数据采集系统.exe`，双击即可运行（无需安装 Python）。
+前往 [Releases](https://github.com/liuli-meng/rs485-modbus-collector/releases) 下载 `RS485-Modbus-Collector.exe`（约 20 MB 单文件免安装版，下载后可自行改回中文名），双击即可运行（无需安装 Python）。
 
 - 默认配置位于 exe 同级目录的 `sensors_config.json`（不存在时会自动生成默认配置）。
 - 没接传感器时，把顶部「数据源」切到 **模拟数据（演示）**，点「开始采集」即可预览全部仪表效果（默认配置已开启模拟模式）。
