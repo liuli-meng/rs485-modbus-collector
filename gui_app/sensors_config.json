@@ -2,7 +2,7 @@
   "port": "COM3",
   "baud": 4800,
   "interval": 1.0,
-  "sim_mode": false,
+  "sim_mode": true,
   "save_csv": true,
   "sensors": [
     {

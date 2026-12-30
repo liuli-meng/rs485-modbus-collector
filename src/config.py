@@ -1,6 +1,8 @@
 # -*- coding: utf-8 -*-
 """485 采集配置。改这里就行，不用动其他文件。"""
 
+import os
+
 # ---------------- 串口参数 ----------------
 # 留空 None 表示自动探测（推荐先跑 scan.py 查出实际值再填死）
 PORT = "COM3"        # 例如 "COM3"
@@ -24,7 +26,7 @@ DEVICES = [
 
 # ---------------- 采集 ----------------
 INTERVAL = 5         # 秒，轮询一圈后等待
-CSV_DIR = r"D:\workbudy\projects\485采集\data"
+CSV_DIR = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "data")
 
 # ---------------- 邮件告警（可选） ----------------
 # 用 QQ 邮箱：设置 -> 账户 -> 开启 SMTP 服务 -> 拿到授权码（不是登录密码）
